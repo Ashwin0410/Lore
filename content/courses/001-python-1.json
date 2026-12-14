@@ -1,0 +1,558 @@
+{
+  "course": {
+    "id": "py1",
+    "number": 1,
+    "title": "Python 1: First Words",
+    "part": "Part 1: Python",
+    "channel": {"name": "Python", "color": "#2E7D5B"},
+    "tag": "CORE",
+    "minutes": 30,
+    "concepts": [
+      {"id": "py1-c1", "name": "What a program is"},
+      {"id": "py1-c2", "name": "Where your code runs"},
+      {"id": "py1-c3", "name": "print() says things out loud"},
+      {"id": "py1-c4", "name": "Words need quotes"},
+      {"id": "py1-c5", "name": "Printing numbers"},
+      {"id": "py1-c6", "name": "Printing several things"},
+      {"id": "py1-c7", "name": "Errors are messages"},
+      {"id": "py1-c8", "name": "Comments are notes"}
+    ],
+    "stars": {"1": 10, "2": 25, "3": 50, "4": 40, "5": 30},
+    "badge": "python-1"
+  },
+
+  "feed": [
+    {"type": "lesson", "id": "py1-c1-l1", "concept": "py1-c1", "title": "A program is a list of instructions", "body": "A recipe tells a cook what to do, step by step. A program tells a computer what to do, step by step. That's the whole secret.", "more": "You are about to write some."},
+    {"type": "lesson", "id": "py1-c1-l2", "concept": "py1-c1", "title": "The computer does exactly what you say", "body": "Nothing more, nothing less. It never guesses what you meant and never improvises. This sounds strict, but it's the best part: your instructions are always obeyed to the letter."},
+    {"type": "lesson", "id": "py1-c1-l3", "concept": "py1-c1", "title": "One line at a time", "body": "Python reads your program from the top, runs the first line, then the next, then the next. Order matters, like steps in a recipe."},
+    {"type": "lesson", "id": "py1-c1-l4", "concept": "py1-c1", "title": "You already think in programs", "body": "Directions to your home. Your morning routine. A biryani recipe. Ordered steps that someone else could follow exactly. That's all code is.", "bubble": "you've got this"},
+    {"type": "lesson", "id": "py1-c1-l5", "concept": "py1-c1", "title": "Why Python", "body": "Python is the programming language closest to plain English, and it's the language of machine learning. The same tool you learn today carries you to the edge of research.", "more": "One language, the whole road."},
+    {"type": "mcq", "id": "py1-c1-e1", "concept": "py1-c1", "star": 1, "prompt": "What is a program?", "options": [
+      {"id": "a", "text": "A list of instructions the computer follows"},
+      {"id": "b", "text": "A kind of computer"},
+      {"id": "c", "text": "A picture on the screen"},
+      {"id": "d", "text": "A password"}
+    ], "answer": "a", "why": "Instructions, in order, followed exactly. Like a recipe for the machine.", "hint": "Think of a recipe."},
+    {"type": "mcq", "id": "py1-c1-e2", "concept": "py1-c1", "star": 1, "prompt": "The computer will always...", "options": [
+      {"id": "a", "text": "do exactly what the instructions say"},
+      {"id": "b", "text": "guess what you meant"},
+      {"id": "c", "text": "fix your mistakes for you"},
+      {"id": "d", "text": "get bored halfway"}
+    ], "answer": "a", "why": "It obeys to the letter. That's why being exact matters.", "hint": "No guessing involved."},
+    {"type": "mcq", "id": "py1-c1-e3", "concept": "py1-c1", "star": 1, "prompt": "In what order does Python read your program?", "options": [
+      {"id": "a", "text": "Top to bottom, one line at a time"},
+      {"id": "b", "text": "Bottom to top"},
+      {"id": "c", "text": "All lines at once"},
+      {"id": "d", "text": "Random order"}
+    ], "answer": "a", "why": "Like a recipe: step 1, then step 2. Order matters.", "hint": "Like reading a recipe."},
+    {"type": "mcq", "id": "py1-c1-e4", "concept": "py1-c1", "star": 1, "prompt": "Which of these is most like a program?", "options": [
+      {"id": "a", "text": "A cooking recipe"},
+      {"id": "b", "text": "A photograph"},
+      {"id": "c", "text": "A song title"},
+      {"id": "d", "text": "A colour"}
+    ], "answer": "a", "why": "Ordered steps that anyone could follow exactly. That's a program in apron form.", "hint": "Which one is a list of steps?"},
+    {"type": "mcq", "id": "py1-c1-e5", "concept": "py1-c1", "star": 1, "prompt": "You wrote the steps in the wrong order. What does the computer do?", "options": [
+      {"id": "a", "text": "Runs them in the wrong order, exactly as written"},
+      {"id": "b", "text": "Reorders them correctly"},
+      {"id": "c", "text": "Refuses to start"},
+      {"id": "d", "text": "Asks you to confirm"}
+    ], "answer": "a", "why": "It follows instructions, it doesn't judge them. Icing before baking, if that's what you wrote.", "hint": "Remember: no guessing, no fixing."},
+
+    {"type": "lesson", "id": "py1-c2-l1", "concept": "py1-c2", "title": "Code needs a kitchen", "body": "A recipe on paper feeds nobody. Code is just text until something runs it. The thing that runs Python is called the interpreter."},
+    {"type": "lesson", "id": "py1-c2-l2", "concept": "py1-c2", "title": "In this app, we run it for you", "body": "Every result you will see in these lessons came from really running the code. Nothing here is faked or hand-typed.", "more": "What you see is what Python truly said."},
+    {"type": "lesson", "id": "py1-c2-l3", "concept": "py1-c2", "title": "Outside the app: Colab", "body": "Later, when you want to run Python yourself, Google Colab runs it free in your browser. Nothing to install, works on any machine.", "bubble": "no setup, promise"},
+    {"type": "lesson", "id": "py1-c2-l4", "concept": "py1-c2", "title": "Write, run, read", "body": "The loop of all programming: write instructions, run them, read what came back. You will do this loop thousands of times, and it never changes."},
+    {"type": "lesson", "id": "py1-c2-l5", "concept": "py1-c2", "title": "What comes back is called output", "body": "Whatever your program says back to you is its output. Next concept, you make your first output ever."},
+    {"type": "mcq", "id": "py1-c2-e1", "concept": "py1-c2", "star": 1, "prompt": "What actually runs Python code?", "options": [
+      {"id": "a", "text": "The interpreter"},
+      {"id": "b", "text": "The keyboard"},
+      {"id": "c", "text": "The screen"},
+      {"id": "d", "text": "The file name"}
+    ], "answer": "a", "why": "The interpreter reads your text and turns it into action. The kitchen for your recipe.", "hint": "It interprets your instructions."},
+    {"type": "mcq", "id": "py1-c2-e2", "concept": "py1-c2", "star": 1, "prompt": "The loop of all programming is...", "options": [
+      {"id": "a", "text": "write, run, read"},
+      {"id": "b", "text": "copy, paste, pray"},
+      {"id": "c", "text": "download, install, restart"},
+      {"id": "d", "text": "save, close, forget"}
+    ], "answer": "a", "why": "Write instructions, run them, read what came back. Thousands of times.", "hint": "Three steps, starts with writing."},
+    {"type": "mcq", "id": "py1-c2-e3", "concept": "py1-c2", "star": 1, "prompt": "Where can you run Python free in a browser, no install?", "options": [
+      {"id": "a", "text": "Google Colab"},
+      {"id": "b", "text": "A calculator app"},
+      {"id": "c", "text": "The settings menu"},
+      {"id": "d", "text": "A PDF reader"}
+    ], "answer": "a", "why": "Colab is a free notebook in the browser. Your lab outside this app.", "hint": "It rhymes with kebab."},
+    {"type": "mcq", "id": "py1-c2-e4", "concept": "py1-c2", "star": 1, "prompt": "What is output?", "options": [
+      {"id": "a", "text": "What the program says back to you"},
+      {"id": "b", "text": "The code you typed"},
+      {"id": "c", "text": "The power cable"},
+      {"id": "d", "text": "A kind of error"}
+    ], "answer": "a", "why": "You write input for the machine, it answers with output.", "hint": "Out, as in what comes out."},
+    {"type": "mcq", "id": "py1-c2-e5", "concept": "py1-c2", "star": 1, "prompt": "The results shown in this app are...", "options": [
+      {"id": "a", "text": "from really running the code"},
+      {"id": "b", "text": "typed in by hand"},
+      {"id": "c", "text": "guesses"},
+      {"id": "d", "text": "random"}
+    ], "answer": "a", "why": "Every output in Lore is execution-verified. If it's shown, it really happened.", "hint": "Nothing here is faked."},
+
+    {"type": "lesson", "id": "py1-c3-l1", "concept": "py1-c3", "title": "print() says things out loud", "body": "Your program is silent by default. print() is how it speaks: whatever you put inside the brackets shows up on the screen.", "code": "print(\"hello, world\")", "output": "hello, world", "bubble": "hello, world"},
+    {"type": "lesson", "id": "py1-c3-l2", "concept": "py1-c3", "title": "The brackets are the mouth", "body": "Whatever you hand to print inside the brackets, it says. The brackets are how you give something to print.", "code": "print(\"good morning\")", "output": "good morning"},
+    {"type": "lesson", "id": "py1-c3-l3", "concept": "py1-c3", "title": "Say anything you like", "body": "Change the words inside, the output changes with them. Your first superpower: making the machine speak.", "code": "print(\"I am learning Python\")", "output": "I am learning Python"},
+    {"type": "lesson", "id": "py1-c3-l4", "concept": "py1-c3", "title": "One print, one line", "body": "Each print() finishes its own line. Two prints, two lines on the screen.", "code": "print(\"one\")\nprint(\"two\")", "output": "one\ntwo"},
+    {"type": "lesson", "id": "py1-c3-l5", "concept": "py1-c3", "title": "Real programmers print constantly", "body": "print is the flashlight. Professionals drop prints into their code all day to see what it's doing inside. You're learning the most-used tool in Python first."},
+    {"type": "lesson", "id": "py1-c3-l6", "concept": "py1-c3", "title": "The exact spelling matters", "body": "All lowercase: print. Writing Print or PRINT means nothing to Python, because computers are exact.", "more": "You'll get used to exact fast. It becomes comfortable."},
+    {"type": "parsons", "id": "py1-c3-e1", "concept": "py1-c3", "star": 1, "chunk": 1, "prompt": "Make it say one, then two", "slots": 2, "blocks": [
+      {"text": "print(\"one\")", "slot": 1},
+      {"text": "print(\"two\")", "slot": 2},
+      {"text": "print(two)", "slot": null}
+    ], "why": "Two prints, two lines, in your order. The trap block has no quotes, so Python would go looking for a thing called two.", "hint": "Words need quotes."},
+    {"type": "fill_blank", "id": "py1-c3-e2", "concept": "py1-c3", "star": 1, "prompt": "Make it say hello", "template": "print({{1}})", "chips": [
+      {"text": "\"hello\"", "correct": true},
+      {"text": "hello", "correct": false},
+      {"text": "Hello()", "correct": false}
+    ], "why": "Words need quotes. Without them Python thinks hello is a name it should know.", "hint": "Words go in quotes."},
+    {"type": "mcq", "id": "py1-c3-e3", "concept": "py1-c3", "star": 1, "prompt": "What will this show?", "code": "print(\"cat\")", "options": [
+      {"id": "a", "text": "cat"},
+      {"id": "b", "text": "\"cat\""},
+      {"id": "c", "text": "print(cat)"},
+      {"id": "d", "text": "nothing"}
+    ], "answer": "a", "why": "The quotes are the wrapper, not the gift. print says what's inside them.", "hint": "Quotes don't get printed."},
+    {"type": "mcq", "id": "py1-c3-e4", "concept": "py1-c3", "star": 1, "prompt": "What will this show?", "code": "print(\"a\")\nprint(\"b\")", "options": [
+      {"id": "a", "text": "a then b, on two lines"},
+      {"id": "b", "text": "ab on one line"},
+      {"id": "c", "text": "b then a"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Each print ends its own line, and lines run top to bottom.", "hint": "One print, one line."},
+    {"type": "fill_blank", "id": "py1-c3-e5", "concept": "py1-c3", "star": 1, "prompt": "Make the machine speak", "template": "{{1}}(\"good evening\")", "chips": [
+      {"text": "print", "correct": true},
+      {"text": "Print", "correct": false},
+      {"text": "say", "correct": false}
+    ], "why": "All lowercase print. Python doesn't know Print or say.", "hint": "Exact spelling, small letters."},
+    {"type": "mcq", "id": "py1-c3-e6", "concept": "py1-c3", "star": 1, "prompt": "Which spelling does Python understand?", "options": [
+      {"id": "a", "text": "print"},
+      {"id": "b", "text": "Print"},
+      {"id": "c", "text": "PRINT"},
+      {"id": "d", "text": "pr int"}
+    ], "answer": "a", "why": "Computers are exact: lowercase print is the only one Python knows.", "hint": "All small letters."},
+
+    {"type": "lesson", "id": "py1-c4-l1", "concept": "py1-c4", "title": "Words wear quotes", "body": "Quotes tell Python: these are words to say, not instructions to follow. Everything inside quotes is just text.", "code": "print(\"sunday\")", "output": "sunday"},
+    {"type": "lesson", "id": "py1-c4-l2", "concept": "py1-c4", "title": "No quotes? Python goes looking", "body": "Write print(sunday) without quotes and Python thinks sunday is a name it should already know. It looks, finds nothing, and complains.", "bubble": "never heard of sunday!"},
+    {"type": "lesson", "id": "py1-c4-l3", "concept": "py1-c4", "title": "Single or double, both work", "body": "Python accepts 'single quotes' and \"double quotes\" equally. Pick one style and stay consistent.", "code": "print('hello')", "output": "hello"},
+    {"type": "lesson", "id": "py1-c4-l4", "concept": "py1-c4", "title": "Quotes make anything text", "body": "Even numbers and math. Inside quotes, Python says it literally and does no math at all.", "code": "print(\"2 + 2\")", "output": "2 + 2"},
+    {"type": "lesson", "id": "py1-c4-l5", "concept": "py1-c4", "title": "The classic first mistake", "body": "Forgetting quotes around words is the most common first-week error in the world. You'll make it, Python will complain, you'll add quotes, done. That's coding.", "more": "Mistakes here cost you nothing, ever."},
+    {"type": "fill_blank", "id": "py1-c4-e1", "concept": "py1-c4", "star": 1, "prompt": "Make it say morning", "template": "print({{1}})", "chips": [
+      {"text": "\"morning\"", "correct": true},
+      {"text": "morning", "correct": false},
+      {"text": "(morning)", "correct": false}
+    ], "why": "Quotes mark it as words to say. Without them, Python goes looking for a thing called morning.", "hint": "Wrap the word."},
+    {"type": "mcq", "id": "py1-c4-e2", "concept": "py1-c4", "star": 1, "prompt": "What needs quotes?", "options": [
+      {"id": "a", "text": "Words you want said"},
+      {"id": "b", "text": "Numbers you want added"},
+      {"id": "c", "text": "The word print itself"},
+      {"id": "d", "text": "The brackets"}
+    ], "answer": "a", "why": "Quotes are for text. print and the brackets are instructions, and numbers go naked.", "hint": "Text wears quotes."},
+    {"type": "mcq", "id": "py1-c4-e3", "concept": "py1-c4", "star": 1, "prompt": "What will this show?", "code": "print(\"2 + 2\")", "options": [
+      {"id": "a", "text": "2 + 2"},
+      {"id": "b", "text": "4"},
+      {"id": "c", "text": "an error"},
+      {"id": "d", "text": "nothing"}
+    ], "answer": "a", "why": "Inside quotes it's just text, so Python says it literally. No math happens.", "hint": "Quotes mean say it, don't solve it."},
+    {"type": "parsons", "id": "py1-c4-e4", "concept": "py1-c4", "star": 1, "chunk": 1, "prompt": "Say hello, then introduce yourself", "slots": 2, "blocks": [
+      {"text": "print(\"hello\")", "slot": 1},
+      {"text": "print(\"nice to meet you\")", "slot": 2},
+      {"text": "print(hello)", "slot": null}
+    ], "why": "Both lines wear quotes. The trap block is naked and would make Python go looking for hello.", "hint": "One block forgot its quotes."},
+    {"type": "mcq", "id": "py1-c4-e5", "concept": "py1-c4", "star": 1, "prompt": "Which line is written correctly?", "options": [
+      {"id": "a", "text": "print(\"dog\")"},
+      {"id": "b", "text": "print(dog)"},
+      {"id": "c", "text": "print \"dog\""},
+      {"id": "d", "text": "\"print\"(dog)"}
+    ], "answer": "a", "why": "Brackets to hand it over, quotes to mark it as words.", "hint": "Brackets and quotes, both."},
+    {"type": "fill_blank", "id": "py1-c4-e6", "concept": "py1-c4", "star": 1, "prompt": "Single quotes work too. Say evening.", "template": "print({{1}})", "chips": [
+      {"text": "'evening'", "correct": true},
+      {"text": "evening", "correct": false},
+      {"text": "''evening", "correct": false}
+    ], "why": "Single quotes are as good as double. Just open and close with the same one.", "hint": "Same quote on both sides."},
+
+    {"type": "lesson", "id": "py1-c5-l1", "concept": "py1-c5", "title": "Numbers go naked", "body": "Numbers don't need quotes. Python already knows 7 is a number.", "code": "print(7)", "output": "7"},
+    {"type": "lesson", "id": "py1-c5-l2", "concept": "py1-c5", "title": "Python does the math first", "body": "Hand print some math and Python works it out, then says the answer.", "code": "print(2 + 3)", "output": "5"},
+    {"type": "lesson", "id": "py1-c5-l3", "concept": "py1-c5", "title": "All four operations", "body": "Plus, minus, times, divide. The star * is times, the slash / is divide.", "code": "print(10 - 4)\nprint(3 * 5)\nprint(8 / 2)", "output": "6\n15\n4.0", "note": "That 4.0 is not a typo: division always answers with a decimal point. More on that soon."},
+    {"type": "lesson", "id": "py1-c5-l4", "concept": "py1-c5", "title": "Quotes change everything", "body": "Same characters, opposite meaning. Quotes say it literally. No quotes does the math.", "code": "print(\"2 + 3\")\nprint(2 + 3)", "output": "2 + 3\n5"},
+    {"type": "lesson", "id": "py1-c5-l5", "concept": "py1-c5", "title": "You now own a calculator", "body": "One that never runs out of battery and shows its work. Print any math, read the answer. This is how you'll check every calculation from now on."},
+    {"type": "mcq", "id": "py1-c5-e1", "concept": "py1-c5", "star": 1, "prompt": "What will this show?", "code": "print(4 + 4)", "options": [
+      {"id": "a", "text": "8"},
+      {"id": "b", "text": "4 + 4"},
+      {"id": "c", "text": "44"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "No quotes, so Python does the math first and says the answer.", "hint": "No quotes means solve it."},
+    {"type": "fill_blank", "id": "py1-c5-e2", "concept": "py1-c5", "star": 1, "prompt": "Make it show 12, using math", "template": "print({{1}})", "chips": [
+      {"text": "3 * 4", "correct": true},
+      {"text": "\"3 * 4\"", "correct": false},
+      {"text": "3 + 4", "correct": false}
+    ], "why": "3 * 4 is 12. The quoted version would be said literally, and 3 + 4 is 7.", "hint": "The star means times."},
+    {"type": "mcq", "id": "py1-c5-e3", "concept": "py1-c5", "star": 1, "prompt": "What will this show?", "code": "print(\"5 + 5\")", "options": [
+      {"id": "a", "text": "5 + 5"},
+      {"id": "b", "text": "10"},
+      {"id": "c", "text": "55"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "It's wearing quotes, so it's text. Said literally, never solved.", "hint": "Check for quotes first."},
+    {"type": "parsons", "id": "py1-c5-e4", "concept": "py1-c5", "star": 1, "chunk": 1, "prompt": "First show 42 by math, then say done", "slots": 2, "blocks": [
+      {"text": "print(6 * 7)", "slot": 1},
+      {"text": "print(\"done\")", "slot": 2},
+      {"text": "print(\"6 * 7\")", "slot": null}
+    ], "why": "Math without quotes gets solved to 42. The trap block wears quotes, so it would just say 6 * 7.", "hint": "Which block actually calculates?"},
+    {"type": "mcq", "id": "py1-c5-e5", "concept": "py1-c5", "star": 1, "prompt": "Which line prints 10?", "options": [
+      {"id": "a", "text": "print(5 + 5)"},
+      {"id": "b", "text": "print(\"5 + 5\")"},
+      {"id": "c", "text": "print(five + five)"},
+      {"id": "d", "text": "print(\"ten\")"}
+    ], "answer": "a", "why": "Naked math gets solved. Quoted math gets recited, and five has no quotes or meaning.", "hint": "Numbers go naked."},
+    {"type": "fill_blank", "id": "py1-c5-e6", "concept": "py1-c5", "star": 1, "prompt": "Make it show 27", "template": "print(9 {{1}} 3)", "chips": [
+      {"text": "*", "correct": true},
+      {"text": "+", "correct": false},
+      {"text": "-", "correct": false}
+    ], "why": "9 times 3 is 27. Plus gives 12, minus gives 6.", "hint": "Which operation makes 9 and 3 into 27?"},
+
+    {"type": "lesson", "id": "py1-c6-l1", "concept": "py1-c6", "title": "Commas let print say several things", "body": "Give print more than one thing, separated by commas, and it says them all on one line.", "code": "print(\"age:\", 27)", "output": "age: 27"},
+    {"type": "lesson", "id": "py1-c6-l2", "concept": "py1-c6", "title": "The space is free", "body": "print puts one space between each thing automatically. You never type that space.", "code": "print(\"good\", \"morning\")", "output": "good morning"},
+    {"type": "lesson", "id": "py1-c6-l3", "concept": "py1-c6", "title": "Mix words and numbers", "body": "Words in quotes, math without, side by side in one print. Python handles each correctly.", "code": "print(\"2 plus 3 is\", 2 + 3)", "output": "2 plus 3 is 5"},
+    {"type": "lesson", "id": "py1-c6-l4", "concept": "py1-c6", "title": "Why this matters: labels", "body": "A bare 98 on the screen means nothing next week. score: 98 still will. From now on, label what you print.", "code": "print(\"score:\", 49 * 2)", "output": "score: 98"},
+    {"type": "lesson", "id": "py1-c6-l5", "concept": "py1-c6", "title": "Commas go between, not inside", "body": "The commas sit between the things, outside the quotes. A comma inside quotes is just a comma being said."},
+    {"type": "mcq", "id": "py1-c6-e1", "concept": "py1-c6", "star": 1, "prompt": "What will this show?", "code": "print(\"a\", \"b\")", "options": [
+      {"id": "a", "text": "a b"},
+      {"id": "b", "text": "ab"},
+      {"id": "c", "text": "a, b"},
+      {"id": "d", "text": "a\"b"}
+    ], "answer": "a", "why": "The comma adds one free space between them.", "hint": "The space comes free."},
+    {"type": "fill_blank", "id": "py1-c6-e2", "concept": "py1-c6", "star": 1, "prompt": "Make it show total: 20", "template": "print(\"total:\", {{1}})", "chips": [
+      {"text": "10 + 10", "correct": true},
+      {"text": "\"10 + 10\"", "correct": false},
+      {"text": "twenty", "correct": false}
+    ], "why": "Naked math becomes 20. The quoted version would literally say 10 + 10.", "hint": "You want the math solved."},
+    {"type": "parsons", "id": "py1-c6-e3", "concept": "py1-c6", "star": 1, "chunk": 1, "prompt": "Introduce yourself with a label", "slots": 1, "blocks": [
+      {"text": "print(\"I am\", 25)", "slot": 1},
+      {"text": "print(\"I am\" 25)", "slot": null}
+    ], "why": "The comma between the two things is required. The trap block dropped it, and Python can't read that.", "hint": "Something small is missing in one block."},
+    {"type": "mcq", "id": "py1-c6-e4", "concept": "py1-c6", "star": 1, "prompt": "What will this show?", "code": "print(\"one\", 1)", "options": [
+      {"id": "a", "text": "one 1"},
+      {"id": "b", "text": "one1"},
+      {"id": "c", "text": "one, 1"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Words and numbers mix fine, with the free space between.", "hint": "Comma means free space."},
+    {"type": "mcq", "id": "py1-c6-e5", "concept": "py1-c6", "star": 1, "prompt": "Which line is correct?", "options": [
+      {"id": "a", "text": "print(\"score:\", 5)"},
+      {"id": "b", "text": "print(\"score:\" 5)"},
+      {"id": "c", "text": "print(score:, 5)"},
+      {"id": "d", "text": "print(, \"score:\" 5)"}
+    ], "answer": "a", "why": "Label in quotes, comma between, number naked.", "hint": "Check commas and quotes."},
+
+    {"type": "lesson", "id": "py1-c7-l1", "concept": "py1-c7", "title": "Errors are Python talking to you", "body": "An error doesn't mean you're bad at this. It means Python read your line and is telling you exactly what confused it. It's feedback, not failure."},
+    {"type": "lesson", "id": "py1-c7-l2", "concept": "py1-c7", "title": "Read the last line first", "body": "Error messages end with the point. The last line names the problem, like NameError or SyntaxError. Start there, always."},
+    {"type": "lesson", "id": "py1-c7-l3", "concept": "py1-c7", "title": "NameError: never heard of it", "body": "NameError: name 'sunday' is not defined. Translation: you used a word without quotes, so Python went looking for something called sunday and found nothing.", "bubble": "add quotes, sorted"},
+    {"type": "lesson", "id": "py1-c7-l4", "concept": "py1-c7", "title": "SyntaxError: can't read this", "body": "SyntaxError means the line itself is malformed, like a missing bracket or a missing quote. Python couldn't even start running it."},
+    {"type": "lesson", "id": "py1-c7-l5", "concept": "py1-c7", "title": "Errors are a daily normal", "body": "Professional programmers see errors every single day. The skill is not avoiding them. The skill is reading them calmly and fixing one line.", "more": "And in here, wrong answers never cost you anything."},
+    {"type": "mcq", "id": "py1-c7-e1", "concept": "py1-c7", "star": 1, "prompt": "An error message means...", "options": [
+      {"id": "a", "text": "Python is telling you what confused it"},
+      {"id": "b", "text": "you failed"},
+      {"id": "c", "text": "the computer is broken"},
+      {"id": "d", "text": "start everything over"}
+    ], "answer": "a", "why": "It's feedback with an address. Read it, fix the line, move on.", "hint": "It's a message, not a verdict."},
+    {"type": "mcq", "id": "py1-c7-e2", "concept": "py1-c7", "star": 1, "prompt": "Where in an error message is the actual problem named?", "options": [
+      {"id": "a", "text": "The last line"},
+      {"id": "b", "text": "The first line"},
+      {"id": "c", "text": "The middle"},
+      {"id": "d", "text": "It's hidden"}
+    ], "answer": "a", "why": "The last line names the error type. Read bottom-up.", "hint": "Read it like a punchline."},
+    {"type": "mcq", "id": "py1-c7-e3", "concept": "py1-c7", "star": 1, "prompt": "print(monday) with no quotes causes which error?", "options": [
+      {"id": "a", "text": "NameError"},
+      {"id": "b", "text": "SyntaxError"},
+      {"id": "c", "text": "MathError"},
+      {"id": "d", "text": "No error"}
+    ], "answer": "a", "why": "Python goes looking for something called monday, finds nothing: NameError.", "hint": "Python went looking for a name."},
+    {"type": "mcq", "id": "py1-c7-e4", "concept": "py1-c7", "star": 1, "prompt": "A missing bracket causes which error?", "options": [
+      {"id": "a", "text": "SyntaxError"},
+      {"id": "b", "text": "NameError"},
+      {"id": "c", "text": "QuoteError"},
+      {"id": "d", "text": "PrintError"}
+    ], "answer": "a", "why": "The line itself is malformed, so Python can't even read it: SyntaxError.", "hint": "The sentence itself is broken."},
+    {"type": "mcq", "id": "py1-c7-e5", "concept": "py1-c7", "star": 1, "prompt": "You hit an error. The professional move is...", "options": [
+      {"id": "a", "text": "read the last line, fix that one thing"},
+      {"id": "b", "text": "delete everything"},
+      {"id": "c", "text": "restart the computer"},
+      {"id": "d", "text": "never use print again"}
+    ], "answer": "a", "why": "One message, one line, one fix. That calm loop is the actual skill.", "hint": "Small fix, not big drama."},
+
+    {"type": "lesson", "id": "py1-c8-l1", "concept": "py1-c8", "title": "The # line is for humans", "body": "Any line starting with # is a comment. Python skips it completely. It's your notebook inside the code.", "code": "# this is a note to myself\nprint(\"hi\")", "output": "hi"},
+    {"type": "lesson", "id": "py1-c8-l2", "concept": "py1-c8", "title": "Why bother writing notes", "body": "In two weeks you won't remember why you wrote a line. The comment remembers for you. Future-you is the reader."},
+    {"type": "lesson", "id": "py1-c8-l3", "concept": "py1-c8", "title": "Comments can share a line", "body": "Everything after the # is ignored, even at the end of a working line.", "code": "print(3 * 7)  # my lucky number", "output": "21"},
+    {"type": "lesson", "id": "py1-c8-l4", "concept": "py1-c8", "title": "Good comments say why", "body": "Bad: # prints the number. Python can see that. Good: # price includes delivery. That's the part the code can't say by itself."},
+    {"type": "lesson", "id": "py1-c8-l5", "concept": "py1-c8", "title": "Your first full program", "body": "A note, then two spoken lines. Three lines, and it's a real program, yours.", "code": "# my first program\nprint(\"hello, world\")\nprint(\"I wrote this\")", "output": "hello, world\nI wrote this", "more": "Next: you build one yourself, as the course project."},
+    {"type": "mcq", "id": "py1-c8-e1", "concept": "py1-c8", "star": 1, "prompt": "What does Python do with a line starting with #?", "options": [
+      {"id": "a", "text": "Skips it completely"},
+      {"id": "b", "text": "Prints it"},
+      {"id": "c", "text": "Runs it twice"},
+      {"id": "d", "text": "Reports an error"}
+    ], "answer": "a", "why": "Comments are for humans. Python walks right past them.", "hint": "It's a note, not an instruction."},
+    {"type": "mcq", "id": "py1-c8-e2", "concept": "py1-c8", "star": 1, "prompt": "What will this show?", "code": "# print(\"a\")\nprint(\"b\")", "options": [
+      {"id": "a", "text": "b"},
+      {"id": "b", "text": "a then b"},
+      {"id": "c", "text": "a"},
+      {"id": "d", "text": "nothing"}
+    ], "answer": "a", "why": "The first line is commented out, so only b is spoken.", "hint": "One of those lines is a note."},
+    {"type": "fill_blank", "id": "py1-c8-e3", "concept": "py1-c8", "star": 1, "prompt": "Turn this into a note Python will skip", "template": "{{1}} delivery included", "chips": [
+      {"text": "#", "correct": true},
+      {"text": "//", "correct": false},
+      {"text": "\"\"", "correct": false}
+    ], "why": "The # makes it a comment. // belongs to other languages.", "hint": "One symbol starts every Python note."},
+    {"type": "parsons", "id": "py1-c8-e4", "concept": "py1-c8", "star": 1, "chunk": 1, "prompt": "Build: a note, then begin, then end", "slots": 3, "blocks": [
+      {"text": "# my notes", "slot": 1},
+      {"text": "print(\"begin\")", "slot": 2},
+      {"text": "print(\"end\")", "slot": 3}
+    ], "why": "Note first for the humans, then the two instructions run top to bottom.", "hint": "Notes usually sit on top."},
+    {"type": "mcq", "id": "py1-c8-e5", "concept": "py1-c8", "star": 1, "prompt": "Which is the better comment?", "options": [
+      {"id": "a", "text": "# price includes delivery"},
+      {"id": "b", "text": "# this prints a number"},
+      {"id": "c", "text": "# code below"},
+      {"id": "d", "text": "# comment"}
+    ], "answer": "a", "why": "Good comments say why, not what. The code already shows the what.", "hint": "Which one tells you something the code can't?"},
+
+    {"type": "result", "id": "py1-r1", "concept": null, "kind": "course_complete", "message": "Python 1 is yours. 41 lessons, 43 exercises, zero laptops involved. The machine speaks when you tell it to.", "award": "badge:python-1", "next_label": "Keep scrolling · Python 2"}
+  ],
+
+  "practice": [
+    {"type": "fill_blank", "id": "py1-c3-p1", "concept": "py1-c3", "star": 1, "prompt": "Make it say goodnight", "template": "print({{1}})", "chips": [
+      {"text": "\"goodnight\"", "correct": true},
+      {"text": "goodnight", "correct": false},
+      {"text": "say goodnight", "correct": false}
+    ], "why": "Words wear quotes, always.", "hint": "Wrap the word."},
+    {"type": "mcq", "id": "py1-c3-p2", "concept": "py1-c3", "star": 1, "prompt": "What will this show?", "code": "print(\"tea time\")", "options": [
+      {"id": "a", "text": "tea time"},
+      {"id": "b", "text": "\"tea time\""},
+      {"id": "c", "text": "teatime"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "print says what's inside the quotes, without the quotes.", "hint": "Quotes aren't printed."},
+    {"type": "mcq", "id": "py1-c5-p1", "concept": "py1-c5", "star": 1, "prompt": "What will this show?", "code": "print(9 - 3)", "options": [
+      {"id": "a", "text": "6"},
+      {"id": "b", "text": "9 - 3"},
+      {"id": "c", "text": "93"},
+      {"id": "d", "text": "12"}
+    ], "answer": "a", "why": "No quotes, so the math gets solved.", "hint": "Solve it."},
+    {"type": "fill_blank", "id": "py1-c5-p2", "concept": "py1-c5", "star": 1, "prompt": "Make it show 100", "template": "print({{1}})", "chips": [
+      {"text": "10 * 10", "correct": true},
+      {"text": "\"100\"", "correct": false},
+      {"text": "10 + 10", "correct": false}
+    ], "why": "10 * 10 computes to the number 100. The quoted one says text, and 10 + 10 is 20.", "hint": "Times, not plus."},
+    {"type": "parsons", "id": "py1-c6-p1", "concept": "py1-c6", "star": 1, "chunk": 1, "prompt": "Show the day with a label, then say bye", "slots": 2, "blocks": [
+      {"text": "print(\"day:\", 14)", "slot": 1},
+      {"text": "print(\"bye\")", "slot": 2},
+      {"text": "print(\"day:\" 14)", "slot": null}
+    ], "why": "Label, comma, value. The trap block lost its comma.", "hint": "Commas between things."},
+    {"type": "mcq", "id": "py1-c7-p1", "concept": "py1-c7", "star": 1, "prompt": "print(friday) shows NameError. The fix is...", "options": [
+      {"id": "a", "text": "put quotes around friday"},
+      {"id": "b", "text": "write it in capitals"},
+      {"id": "c", "text": "add more brackets"},
+      {"id": "d", "text": "restart the app"}
+    ], "answer": "a", "why": "NameError on a word almost always means missing quotes.", "hint": "What do words wear?"},
+    {"type": "mcq", "id": "py1-c8-p1", "concept": "py1-c8", "star": 1, "prompt": "What will this show?", "code": "print(\"start\")  # the opener", "options": [
+      {"id": "a", "text": "start"},
+      {"id": "b", "text": "start # the opener"},
+      {"id": "c", "text": "the opener"},
+      {"id": "d", "text": "nothing"}
+    ], "answer": "a", "why": "Everything after # is ignored, even on a working line.", "hint": "Where does the note begin?"},
+    {"type": "fill_blank", "id": "py1-c6-p2", "concept": "py1-c6", "star": 1, "prompt": "Show age: 30", "template": "print(\"age:\"{{1}} 30)", "chips": [
+      {"text": ",", "correct": true},
+      {"text": ".", "correct": false},
+      {"text": "+", "correct": false}
+    ], "why": "The comma separates the label from the value and adds the free space.", "hint": "The separator print loves."},
+
+    {"type": "mcq", "id": "py1-c5-p3", "concept": "py1-c5", "star": 2, "prompt": "What will this show?", "code": "print(20 / 4)", "options": [
+      {"id": "a", "text": "5.0"},
+      {"id": "b", "text": "5"},
+      {"id": "c", "text": "20 / 4"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Division always answers with a decimal point, even when it lands exactly.", "hint": "Remember what division does to answers."},
+    {"type": "parsons", "id": "py1-c3-p3", "concept": "py1-c3", "star": 2, "chunk": 1, "prompt": "Say three words, one per line: ready, set, go", "slots": 3, "blocks": [
+      {"text": "print(\"ready\")", "slot": 1},
+      {"text": "print(\"set\")", "slot": 2},
+      {"text": "print(\"go\")", "slot": 3},
+      {"text": "print(\"ready, set, go\")", "slot": null}
+    ], "why": "Three lines need three prints. The trap block says everything on one line.", "hint": "One line of output per print."},
+    {"type": "mcq", "id": "py1-c4-p1", "concept": "py1-c4", "star": 2, "prompt": "What will this show?", "code": "print(\"7\")", "options": [
+      {"id": "a", "text": "7"},
+      {"id": "b", "text": "\"7\""},
+      {"id": "c", "text": "an error"},
+      {"id": "d", "text": "seven"}
+    ], "answer": "a", "why": "It looks the same as printing the number, but inside quotes it's text wearing a 7 costume.", "hint": "What's inside the quotes gets said."},
+    {"type": "fill_blank", "id": "py1-c5-p4", "concept": "py1-c5", "star": 2, "prompt": "Make it show 2.5", "template": "print(5 {{1}} 2)", "chips": [
+      {"text": "/", "correct": true},
+      {"text": "*", "correct": false},
+      {"text": "-", "correct": false}
+    ], "why": "5 divided by 2 is 2.5. Times gives 10, minus gives 3.", "hint": "Which operation makes halves?"},
+    {"type": "mcq", "id": "py1-c6-p3", "concept": "py1-c6", "star": 2, "prompt": "What will this show?", "code": "print(\"sum:\", 2 + 2, \"done\")", "options": [
+      {"id": "a", "text": "sum: 4 done"},
+      {"id": "b", "text": "sum: 2 + 2 done"},
+      {"id": "c", "text": "sum:4done"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Three things, two free spaces, and the naked math gets solved.", "hint": "Count the commas."},
+    {"type": "mcq", "id": "py1-c8-p2", "concept": "py1-c8", "star": 2, "prompt": "What will this show?", "code": "# print(\"x\")\n# print(\"y\")\nprint(\"z\")", "options": [
+      {"id": "a", "text": "z"},
+      {"id": "b", "text": "x y z"},
+      {"id": "c", "text": "nothing"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Two of the three lines are notes. Only z is spoken.", "hint": "Count the # marks."},
+    {"type": "parsons", "id": "py1-c8-p3", "concept": "py1-c8", "star": 2, "chunk": 1, "prompt": "A note about lunch, then show the total of 8 + 4", "slots": 2, "blocks": [
+      {"text": "# lunch budget", "slot": 1},
+      {"text": "print(\"total:\", 8 + 4)", "slot": 2},
+      {"text": "print(\"# lunch budget\")", "slot": null}
+    ], "why": "The trap block would say the # out loud instead of keeping it as a note.", "hint": "A note is never inside quotes."},
+    {"type": "mcq", "id": "py1-c7-p2", "concept": "py1-c7", "star": 2, "prompt": "Which line causes a SyntaxError?", "options": [
+      {"id": "a", "text": "print(\"hi\""},
+      {"id": "b", "text": "print(\"hi\")"},
+      {"id": "c", "text": "print(7)"},
+      {"id": "d", "text": "# print(hi"}
+    ], "answer": "a", "why": "A bracket opened and never closed: Python can't read the line at all. The commented one is skipped entirely.", "hint": "Count the brackets."},
+
+    {"type": "mcq", "id": "py1-mix-p1", "concept": "py1-c5", "star": 3, "prompt": "What will this show?", "code": "print(\"3 * 3\")\nprint(3 * 3)", "options": [
+      {"id": "a", "text": "3 * 3 then 9"},
+      {"id": "b", "text": "9 then 9"},
+      {"id": "c", "text": "3 * 3 then 3 * 3"},
+      {"id": "d", "text": "9 then 3 * 3"}
+    ], "answer": "a", "why": "First line wears quotes and gets recited. Second is naked and gets solved.", "hint": "Check each line for quotes."},
+    {"type": "parsons", "id": "py1-mix-p2", "concept": "py1-c8", "star": 3, "chunk": 1, "prompt": "A tiny receipt: note, item with price, total of 3 + 2", "slots": 3, "blocks": [
+      {"text": "# receipt", "slot": 1},
+      {"text": "print(\"samosa:\", 3)", "slot": 2},
+      {"text": "print(\"total:\", 3 + 2)", "slot": 3},
+      {"text": "print(total)", "slot": null}
+    ], "why": "Note on top, labeled lines below. The trap block uses total without quotes, a NameError waiting to happen.", "hint": "One block would make Python go looking."},
+    {"type": "mcq", "id": "py1-mix-p3", "concept": "py1-c6", "star": 3, "prompt": "What will this show?", "code": "print(\"a\", \"b\")\nprint(\"ab\")", "options": [
+      {"id": "a", "text": "a b then ab"},
+      {"id": "b", "text": "ab then ab"},
+      {"id": "c", "text": "a b then a b"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "The comma adds a free space; the single string has none.", "hint": "One has a comma, one doesn't."},
+    {"type": "fill_blank", "id": "py1-mix-p4", "concept": "py1-c5", "star": 3, "prompt": "The bill is 3 items at 7 each. Show bill: 21", "template": "print(\"bill:\", {{1}})", "chips": [
+      {"text": "3 * 7", "correct": true},
+      {"text": "\"3 * 7\"", "correct": false},
+      {"text": "3 + 7", "correct": false}
+    ], "why": "Three sevens is 3 * 7. Quoted math is just words, and 3 + 7 is 10.", "hint": "Items times price."},
+    {"type": "mcq", "id": "py1-mix-p5", "concept": "py1-c7", "star": 3, "prompt": "Which line runs without any error?", "options": [
+      {"id": "a", "text": "print(\"result:\", 6 / 2)"},
+      {"id": "b", "text": "print(result)"},
+      {"id": "c", "text": "print(\"result:\" 6)"},
+      {"id": "d", "text": "Print(\"result\")"}
+    ], "answer": "a", "why": "The others: a NameError, a missing comma, and a capital P Python doesn't know.", "hint": "Check quotes, commas, spelling."},
+    {"type": "mcq", "id": "py1-mix-p6", "concept": "py1-c8", "star": 3, "prompt": "What will this show?", "code": "print(\"paid\")  # print(\"unpaid\")", "options": [
+      {"id": "a", "text": "paid"},
+      {"id": "b", "text": "paid unpaid"},
+      {"id": "c", "text": "unpaid"},
+      {"id": "d", "text": "nothing"}
+    ], "answer": "a", "why": "The second print lives inside a comment, so it never runs.", "hint": "Everything after # sleeps."},
+
+    {"type": "mcq", "id": "py1-j-p1", "concept": "py1-c8", "star": 4, "prompt": "Your program gives a weird number and you don't know why. The first tool to reach for?", "options": [
+      {"id": "a", "text": "print the values at each step to look inside"},
+      {"id": "b", "text": "delete the program"},
+      {"id": "c", "text": "add comments everywhere"},
+      {"id": "d", "text": "rename the file"}
+    ], "answer": "a", "why": "print is the flashlight. Comments explain code to humans; print reveals what the machine is actually doing.", "hint": "Which one lets you SEE?"},
+    {"type": "mcq", "id": "py1-j-p2", "concept": "py1-c6", "star": 4, "prompt": "You're printing a result for future-you to read next month. Which line is the professional choice?", "options": [
+      {"id": "a", "text": "print(\"monthly cost:\", 120 * 12)"},
+      {"id": "b", "text": "print(120 * 12)"},
+      {"id": "c", "text": "print(\"1440\")"},
+      {"id": "d", "text": "print(\"monthly cost\")"}
+    ], "answer": "a", "why": "A label plus live math: readable AND always up to date. The bare number and the hardcoded text both rot.", "hint": "Label plus math beats either alone."},
+    {"type": "parsons", "id": "py1-j-p3", "concept": "py1-c8", "star": 4, "chunk": 2, "prompt": "Assemble the whole mini program: note, greeting, labeled sum", "slots": 2, "blocks": [
+      {"text": "# tiny demo\nprint(\"welcome\")", "slot": 1},
+      {"text": "print(\"sum:\", 5 + 5)", "slot": 2},
+      {"text": "print(\"sum:\", \"5 + 5\")", "slot": null}
+    ], "why": "Bigger pieces now: the first block is two lines in one move. The trap quotes the math, so it would never be solved.", "hint": "One block recites instead of calculating."},
+    {"type": "mcq", "id": "py1-j-p4", "concept": "py1-c8", "star": 4, "prompt": "Which comment earns its place?", "options": [
+      {"id": "a", "text": "# price in pounds, delivery included"},
+      {"id": "b", "text": "# this is a print statement"},
+      {"id": "c", "text": "# code"},
+      {"id": "d", "text": "# line 3"}
+    ], "answer": "a", "why": "It says the WHY the code can't say. The others repeat what any reader already sees.", "hint": "Why beats what."},
+    {"type": "mcq", "id": "py1-j-p5", "concept": "py1-c7", "star": 4, "prompt": "A teammate's line is print(\"hi\" and it fails. Without running it, your diagnosis?", "options": [
+      {"id": "a", "text": "SyntaxError, the bracket never closes"},
+      {"id": "b", "text": "NameError, hi is undefined"},
+      {"id": "c", "text": "It prints hi fine"},
+      {"id": "d", "text": "The quotes are the problem"}
+    ], "answer": "a", "why": "Open bracket, no close: Python can't even read it. Reading errors before running is a pro habit.", "hint": "Count what opens and closes."},
+    {"type": "parsons", "id": "py1-j-p6", "concept": "py1-c6", "star": 4, "chunk": 2, "prompt": "A two-move scoreboard: title, then both halves with labels", "slots": 2, "blocks": [
+      {"text": "print(\"scoreboard\")", "slot": 1},
+      {"text": "print(\"first half:\", 36)\nprint(\"second half:\", 41)", "slot": 2},
+      {"text": "print(first half, 36)", "slot": null}
+    ], "why": "The second move carries two lines at once, chunking like a pro. The trap has naked words and no quotes.", "hint": "Labels wear quotes."},
+
+    {"type": "mcq", "id": "py1-s5-p1", "concept": "py1-c5", "star": 5, "prompt": "What will this show?", "code": "print(\"total\", 2 * 3, \"items\")\nprint(\"2 * 3 items\")", "options": [
+      {"id": "a", "text": "total 6 items then 2 * 3 items"},
+      {"id": "b", "text": "total 6 items then 6 items"},
+      {"id": "c", "text": "total 2 * 3 items then 2 * 3 items"},
+      {"id": "d", "text": "an error"}
+    ], "answer": "a", "why": "Line one solves the naked math between labels. Line two is one quoted string, recited whole.", "hint": null},
+    {"type": "parsons", "id": "py1-s5-p2", "concept": "py1-c8", "star": 5, "chunk": 3, "prompt": "The full first-program shape, two moves, no help", "slots": 2, "blocks": [
+      {"text": "# day one\nprint(\"hello, world\")", "slot": 1},
+      {"text": "print(\"lines so far:\", 1 + 1)", "slot": 2},
+      {"text": "# day one\nprint(hello, world)", "slot": null}
+    ], "why": "The trap block lost its quotes: two NameErrors in one line.", "hint": null},
+    {"type": "mcq", "id": "py1-s5-p3", "concept": "py1-c7", "star": 5, "prompt": "Exactly one of these runs clean. Which?", "options": [
+      {"id": "a", "text": "print(\"ok:\", 10 / 5)"},
+      {"id": "b", "text": "print(\"ok:\" 10 / 5)"},
+      {"id": "c", "text": "print(ok, 10 / 5)"},
+      {"id": "d", "text": "PRINT(\"ok\")"}
+    ], "answer": "a", "why": "Missing comma, missing quotes, wrong capitals: three classic breaks, one clean line.", "hint": null},
+    {"type": "fill_blank", "id": "py1-s5-p4", "concept": "py1-c5", "star": 5, "prompt": "Show exactly 7.5", "template": "print(15 {{1}} 2)", "chips": [
+      {"text": "/", "correct": true},
+      {"text": "*", "correct": false},
+      {"text": "-", "correct": false}
+    ], "why": "15 / 2 is 7.5. Division is the one that makes decimals.", "hint": null},
+    {"type": "mcq", "id": "py1-s5-p5", "concept": "py1-c8", "star": 5, "prompt": "What will this show?", "code": "# print(\"a\")\nprint(\"b\")  # print(\"c\")\nprint(\"d\")", "options": [
+      {"id": "a", "text": "b then d"},
+      {"id": "b", "text": "a, b, c, d"},
+      {"id": "c", "text": "b, c, d"},
+      {"id": "d", "text": "d only"}
+    ], "answer": "a", "why": "The a line is fully asleep, c sleeps after the #, so only b and d speak.", "hint": null}
+  ],
+
+  "project": {
+    "title": "Greeting Card",
+    "trophy": "small",
+    "intro": "You will build a card generator: a real program that prints a decorated greeting. Line by line, your first file.",
+    "output_file": "greeting_card.py",
+    "cards": [
+      {"type": "fill_blank", "id": "py1-pr-1", "concept": "py1-c8", "star": 1, "prompt": "Step 1. Every good file starts with a note saying what it is.", "template": "# {{1}}", "chips": [
+        {"text": "greeting card", "correct": true},
+        {"text": "print stuff", "correct": false},
+        {"text": "hello", "correct": false}
+      ], "why": "The note names the file's purpose for future-you.", "hint": "What are we building?"},
+      {"type": "parsons", "id": "py1-pr-2", "concept": "py1-c3", "star": 1, "chunk": 1, "prompt": "Step 2. Open with a border line.", "slots": 1, "blocks": [
+        {"text": "print(\"***************\")", "slot": 1},
+        {"text": "print(***************)", "slot": null}
+      ], "why": "The stars are just text, so they wear quotes like any words.", "hint": "Even stars need quotes."},
+      {"type": "parsons", "id": "py1-pr-3", "concept": "py1-c4", "star": 1, "chunk": 1, "prompt": "Step 3. The greeting itself.", "slots": 1, "blocks": [
+        {"text": "print(\"Happy Birthday, Alex!\")", "slot": 1},
+        {"text": "print(Happy Birthday, Alex!)", "slot": null}
+      ], "why": "Whole sentence, one pair of quotes around all of it.", "hint": "The whole sentence is text."},
+      {"type": "parsons", "id": "py1-pr-4", "concept": "py1-c5", "star": 1, "chunk": 1, "prompt": "Step 4. A line with live math: age next year, 24 + 1.", "slots": 1, "blocks": [
+        {"text": "print(\"Age next year:\", 24 + 1)", "slot": 1},
+        {"text": "print(\"Age next year:\", \"24 + 1\")", "slot": null}
+      ], "why": "Naked math gets solved to 25. The trap would recite 24 + 1 forever.", "hint": "You want Python to do the math."},
+      {"type": "parsons", "id": "py1-pr-5", "concept": "py1-c6", "star": 1, "chunk": 1, "prompt": "Step 5. Sign it with a label.", "slots": 1, "blocks": [
+        {"text": "print(\"From:\", \"your friend\")", "slot": 1},
+        {"text": "print(\"From:\" \"your friend\")", "slot": null}
+      ], "why": "The comma gives the free space between label and name.", "hint": "What goes between two things in print?"},
+      {"type": "parsons", "id": "py1-pr-6", "concept": "py1-c3", "star": 1, "chunk": 1, "prompt": "Step 6. Close the border. Card complete.", "slots": 1, "blocks": [
+        {"text": "print(\"***************\")", "slot": 1}
+      ], "why": "Symmetry: the card closes the way it opened.", "hint": "Match the opening."}
+    ]
+  },
+
+  "cheat_sheet": [
+    {"name": "A program", "explain": "A list of instructions the computer follows exactly, top to bottom.", "form": "step 1, step 2, step 3", "example": "like a recipe, but obeyed"},
+    {"name": "Running code", "explain": "The interpreter turns your text into action.", "form": "write -> run -> read", "example": "this app runs it for you"},
+    {"name": "print()", "explain": "How your program says things out loud.", "form": "print(thing)", "example": "print(\"hi\")  # hi"},
+    {"name": "Quotes", "explain": "Words to say, not instructions to follow.", "form": "print(\"words\")", "example": "print(\"2 + 2\")  # 2 + 2"},
+    {"name": "Numbers", "explain": "No quotes needed, math gets solved first.", "form": "print(math)", "example": "print(2 + 3)  # 5"},
+    {"name": "Commas", "explain": "Say several things, one free space between.", "form": "print(a, b)", "example": "print(\"age:\", 27)  # age: 27"},
+    {"name": "Errors", "explain": "Messages, not failures. Read the last line first.", "form": "last line names it", "example": "print(cat)  # NameError"},
+    {"name": "Comments", "explain": "Notes Python skips. Say why, not what.", "form": "# your note", "example": "# price includes delivery"}
+  ]
+}

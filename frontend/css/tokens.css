@@ -1,0 +1,101 @@
+/* Direction 2 locked tokens. The only place colors, fonts, radii and shadows are defined.
+   Source of truth: master-spec section 12. Do not restyle anywhere else. */
+
+:root {
+  /* surfaces and text */
+  --bg: #FFFDF9;
+  --ink: #26231E;
+  --gray-1: #5C564D;
+  --gray-2: #8A8377;
+  --gray-3: #A39B8C;
+  --border: #E7E1D6;
+  --paper: #FFFFFF;
+
+  /* accents */
+  --gold: #E3A818;
+
+  /* channel colors */
+  --ch-python: #2E7D5B;
+  --ch-numpy: #4668C8;
+  --ch-pandas: #5A7DE0;
+  --ch-numbers: #EF6C45;
+  --ch-derivatives: #0EA5E9;
+  --ch-linalg: #F59E0B;
+  --ch-ml: #14B8A6;
+  --ch-dl: #8B5CF6;
+
+  /* cheat sheet chips */
+  --chip-form-bg: #F4F0E8;
+  --chip-form-ink: #6B655A;
+  --chip-ex-bg: #FDEFE9;
+  --chip-ex-ink: #7A3A26;
+  --code-bg: #221F1A;
+
+  /* code syntax on dark */
+  --code-ink: #F2EEE6;
+  --code-keyword: #8AD4B0;
+  --code-string: #E8B86D;
+  --code-number: #9BB8F0;
+  --code-comment: #7D766B;
+
+  /* type */
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "Nunito", -apple-system, sans-serif;
+  --font-code: "JetBrains Mono", Consolas, monospace;
+
+  /* paper drag blocks */
+  --block-radius: 12px;
+  --block-border: 1.5px solid var(--border);
+  --block-shadow: 0 1px 3px rgba(38, 35, 30, 0.07);
+
+  /* spacing scale */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  /* interaction */
+  --tap: 44px;
+  --nav-h: 64px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --snap: 220ms;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.45;
+  overscroll-behavior: none;
+}
+
+h1, h2, h3 { font-family: var(--font-head); font-weight: 600; margin: 0; }
+
+code, pre { font-family: var(--font-code); }
+
+button {
+  font-family: var(--font-body);
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  min-height: var(--tap);
+}
+
+input, textarea {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.hidden { display: none !important; }
