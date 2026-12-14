@@ -10,6 +10,8 @@ if not url:
     url = "sqlite:///./lore.db"
 if url.startswith("postgres://"):
     url = url.replace("postgres://", "postgresql://", 1)
+if url.startswith("postgresql://"):
+    url = url.replace("postgresql://", "postgresql+psycopg://", 1)
 
 connect_args = {"check_same_thread": False} if url.startswith("sqlite") else {}
 engine = create_engine(url, connect_args=connect_args)
